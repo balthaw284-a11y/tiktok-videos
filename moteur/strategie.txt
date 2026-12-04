@@ -1,0 +1,23 @@
+# Stratégie — analyse du 16/11 matin (Metricool, chiffres réels)
+YOUTUBE SHORTS (enfin synchronisé) — vues / likes / durée moyenne vue :
+- Batterie 1231 / 36 / 12 s · PC qui rame 1274 / 35 / 8 s · Bug 2038 1218 / 33 / 9 s
+- Câbles sous-marins 1139 / 22 / 6 s · Téléphone qui chauffe 1254 / 26 / 11 s · CAPTCHA 1095 / 31 / 7 s
+-> ~1 200 vues par Short, très régulier. YouTube marche 4 à 5 fois mieux que TikTok.
+-> Point faible : on regarde seulement 6 à 12 s sur 22-31 s. L'accroche des 3 premières secondes est la priorité.
+TIKTOK — vues / likes :
+- 12/11 : PC qui rame 40 · bug 2038 96 · câbles 262
+- 13/11 : téléphone qui chauffe 256 · CAPTCHA 271
+- 14/11 : 263 (une seule vidéo remontée)
+- 15/11 : rien publié (limite Metricool de 20 posts/mois atteinte -> erreur).
+-> Retour au palier 250-270 depuis le 12/11 au soir. Au-dessus de 150 -> on reste à 2 vidéos/jour.
+
+PROBLÈME BLOQUANT : limite gratuite Metricool (20 publications/mois) atteinte. Les posts du 15/11 ont échoué.
+Ceux du 16/11 (FPS 12h/13h30, spam 18h/18h30) sont « en attente » mais risquent d'échouer pareil.
+-> Publier à la main tant que le mois n'est pas fini (reset le 1/12), ou passer à un plan payant (décision utilisateur).
+
+Décisions :
+- 2 vidéos par jour, YouTube prioritaire (c'est là que sont les vues).
+- Nouveau style « motion design » HyperFrames (v11-v14) à privilégier : accroche visuelle forte dès 0 s.
+- Durée cible 25-32 s, phrase choc dans la 1re seconde, coupe toutes les 2-3 s.
+- Horaires : YouTube 15h-16h (meilleur créneau) et 10h ; TikTok 12h et 18h.
+- En stock, prêtes et jamais publiées : Fermi (v11), Mario 40 Ko (v12), Space Invaders (v13), Poussière d'étoiles (v14), Wi-Fi lent, Ctrl+Z.

@@ -1,0 +1,45 @@
+GUIDE DE PRODUCTION — 3 VIDÉOS TIKTOK INFORMATIQUE PAR JOUR
+Destinataire : balthazarG01@hotmail.com — à envoyer vers 8h (heure de Paris).
+
+1. MISE EN PLACE
+- Récupère les fichiers de l'artifact moteur (Artifact action "read" avec path) : lib.py, render.py, v8.py, gen_page.py,
+  anton-latin-400-normal.ttf, special-elite-latin-400-normal.ttf, topics.txt.
+- Mets-les dans un dossier de travail, avec les deux .ttf dans un sous-dossier fonts/ (lib.py les charge depuis ./fonts/).
+- Outils : python3 + Pillow + numpy, ffmpeg, police JetBrains Mono/Inter système si besoin.
+
+2. SUJETS
+- 3 sujets informatique différents, accrocheurs, techniquement justes, jamais présents dans topics.txt.
+- Varier : sécurité, hardware, internet/réseaux, IA, histoire de l'info, smartphones, jeux vidéo, data/vie privée, logiciels.
+- Idées : pourquoi ta batterie de téléphone s'use ; le mot de passe 123456 cassé en 1 seconde ; ce qui se passe quand tu tapes une URL ;
+  pourquoi ton Wi-Fi est lent ; le bug de l'an 2038 ; un SSD qui perd ses données hors tension ; les câbles sous-marins d'Internet ;
+  le phishing par QR code ; pourquoi un PC ralentit avec le temps ; la RAM expliquée ; le cloud n'est qu'un ordinateur ailleurs ;
+  comment un hacker devine ton mot de passe ; ce que voit ton FAI ; le mode avion ; pourquoi les jeux pèsent 150 Go ; overclocking ;
+  ventirad vs watercooling ; le "deleted" n'efface pas vraiment ; les cookies ; la 5G ; les deepfakes ; le CAPTCHA ; Ctrl+Z ; le BIOS.
+- Prudence scientifique : pas de chiffres inventés, chiffres illustratifs marqués comme exemples.
+
+3. SCRIPT ET VOIX
+- Script de 30 à 40 s (environ 85 à 110 mots), accroche forte dès la 1re phrase, chute à la fin.
+- Voix : Speko audio.synthesize, voice "Mathieu", model "inworld-tts-2", constraints.allowedProviders.tts ["inworld"], intent.language "fr-FR".
+  Écrire les nombres en lettres si ambigus (ex. "deux mille euros", "seize gigas").
+  Le résultat (base64 trop gros) est sauvé dans un fichier : récupérer le .wav et l'url. Transcrire avec audio.transcribe
+  (language "fr", word_timestamps true) pour les timings mot à mot.
+- Audio final : ffmpeg -af "volume=-1.5dB,apad=whole_dur=DUREE" -ar 48000 -ac 2. Aucune musique, aucun effet sonore.
+
+4. ANIMATION (style de référence : v8.py)
+- Copier la structure de v8.py : fond brun chaud moucheté, illustrations façon stickers à gros contours noirs (OL=8),
+  palette INK/CREAM/MUST/ORANGE/BLUE/OLIVE, sous-titres mot à mot (WORDS + GROUPS + captions(), mots-clés * = étiquette moutarde,
+  ! = étiquette orange), lettres découpées ransom(), transitions zig/glitch/whip/zoom toutes les 2-4 s, glitch(), shake().
+- Réutiliser les helpers de v8.py (monitor, tower, brick, chip, codecard, bug, plate, winicon, tag, label, crackline, crt...) et en créer
+  de nouveaux adaptés au sujet. Animation visible dès 0 s, rien de statique, illustrations qui collent exactement à la voix.
+- Durée vidéo = voix + 1,5 à 2 s de titre final, puis noir. 1080x1920, 30 fps.
+- Vérifier quelques images fixes (python3 render.py MODULE x x t1,t2,...) puis rendre : python3 render.py MODULE audio.wav sortie.mp4
+- Compresser pour la page (max 15 Mo par fichier) : ffmpeg -c:v libx264 -preset slow -b:v 2700k -maxrate 3000k -bufsize 6000k
+  -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart videoN.mp4 ; poster : une image jpg 540 px de large (posterN.jpg).
+
+5. LIVRAISON
+- Écrire day.json (voir l'en-tête de gen_page.py), puis python3 gen_page.py day.json index.html.
+- Publier un NOUVEL artifact (Artifact publish, file_path index.html, files videoN.mp4 + posterN.jpg, icon "video").
+- Envoyer le mail avec Gmail send_message à balthazarG01@hotmail.com : sujet "Tes 3 vidéos info du JJ/MM", corps court en français
+  avec les 3 titres et le lien de la page (préciser qu'il faut être connecté à son compte Claude).
+- Mettre à jour topics.txt dans l'artifact moteur : lire puis republier avec url du moteur, files {"topics.txt": nouveau fichier}.
+- Si une étape échoue, envoyer quand même un mail qui explique ce qui manque.

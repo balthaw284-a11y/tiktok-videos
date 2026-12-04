@@ -1,0 +1,11 @@
+# File de sujets (angle « AVANT vs AUJOURD'HUI »), donnés par l'utilisateur le 30/11. Prendre dans l'ordre, 2 par jour, puis marquer [FAIT jj/mm].
+[FAIT 01/12] 1. La RAM et le stockage : avant, une barrette de RAM à 30 € ajoutée soi-même ; aujourd'hui tout est soudé, l'option se paie cher à l'achat.
+[FAIT 02/12] 2. Les batteries de téléphones : avant, batterie clipsée en 10 s pour 15 € ; aujourd'hui collée et liée au téléphone par logiciel.
+[FAIT 02/12] 3. Les jeux vidéo complets : avant, jeu fini sur disque sans internet ; aujourd'hui jeu plus cher, incomplet, microtransactions et abonnements.
+[FAIT 03/12] 4. Les logiciels achetés à vie : avant, acheté une fois pour toujours ; aujourd'hui abonnement mensuel sans fin.
+[FAIT 03/12] 5. Chargeurs et écouteurs dans la boîte : avant inclus ; aujourd'hui à racheter séparément « pour l'écologie ».
+6. Options bloquées (voitures, appareils) : avant, toutes les capacités du produit ; aujourd'hui des fonctions déjà installées verrouillées derrière un abonnement.
+7. Écrans et pièces de rechange : avant, n'importe quel réparateur ; aujourd'hui pièces liées au numéro de série (appairage).
+8. Stockage local vs cloud : avant, port carte SD pour 128 Go pas cher ; aujourd'hui supprimé, cloud payant chaque mois.
+9. Cartouches d'imprimante : avant, recharge ou génériques ; aujourd'hui puces qui bloquent l'encre non officielle.
+10. Cartes graphiques : avant, le haut de gamme au prix d'une console ; aujourd'hui priorité aux serveurs d'IA, prix qui explosent pour les joueurs.

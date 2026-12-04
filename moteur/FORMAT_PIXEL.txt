@@ -1,0 +1,25 @@
+FORMAT VALIDÉ LE 01/12 — modèle : /home/user/prod/r2/v47 (« Ton PC ne s'améliore plus », RAM soudée)
+Style : pixel art façon vieux jeu vidéo, loup en costume (cynique) + cochon à lunettes (naïf), boîte de dialogue en bas avec nom du perso,
+titre pixel blanc 2 lignes + « (C'EST ÇA LE PROBLÈME) » jaune, question finale + « DIS-LE EN COMMENTAIRE » en bas.
+
+1) VOIX (validée « voix K ») : Speko audio_synthesize, une réplique par appel :
+   {"voice":"fr-FR-Marc:MAI-Voice-2.1","model":"MAI-Voice-2.1","intent":{"language":"fr-FR"},
+    "instructions": cochon = "Petit cochon naïf de dessin animé : voix aiguë, rapide, ..." / loup = "Grand méchant loup de dessin animé : voix grave, sournoise, moqueuse ...",
+    "constraints":{"allowedProviders":{"tts":["azure"]}}}
+   AUCUN traitement de voix (pas de changement de hauteur, pas d'égaliseur) : l'utilisateur a trouvé ça horrible.
+   Coût mesuré : ~0,014 $ par vidéo (crédit Speko gratuit ~7,46 $ le 01/12).
+   Copier les wav dans /home/user/prod/audio/n/vNN/l0.wav, l1.wav ... + écrire lignes.txt (« P|texte » / « L|texte », « || » = nouveau plan).
+2) ASSEMBLAGE : python3 /home/user/prod/outils/assemble_mai.py NN /home/user/prod/audio/n/vNN /home/user/prod/audio/n/vNN/lignes.txt 1.12
+   (1.12 = accélération légère ; viser 30-35 s, réduire le texte plutôt qu'accélérer plus). Puis norm.py -> r2/vNN/mix.wav,
+   config.json avec "segs" (= segsNN.json arrondi), "duration".
+3) ANIMATION : copier /home/user/prod/r2/v47/scene.js (lignes 1-129) + /home/user/prod/props.js ; garder tout le moteur (pixel, police, persos, décors, boîte de dialogue, actor, blocks, flash, plate, big, sparks...)
+   et RÉÉCRIRE la partie « PLANS » : un bloc par plan (segment), objets pixel propres au sujet, AVANT / AUJOURD'HUI, prix qui claquent, punchs,
+   transitions variées (trans b/f/s), un changement visuel toutes les 1,5-2 s. Changer T1/T2 (titre) et Q1 (question finale).
+4) Contrôle : node shared/snap.cjs (planche), corriger les chevauchements, puis ./render11.sh vNN nom, compression crf 21.
+5) PIÈGES :
+   - Titre ligne 1 ≤ 13 caractères en taille 13, sinon taille 12.
+   - Pas de « / » ni « % » dans le texte pixel (absents de la police).
+   - Gros texte : caractères × 6 × taille ≤ 1080.
+   - Boîte de dialogue : pages ≤ 44 caractères (remplacer « > 50 » par « > 44 »).
+   - Mot répété dans une réplique (« Comme avant ? … Avant ») : vérifier segsNN.json, aucun plan de durée nulle ou négative.
+6) RESTAURATION si /home/user/prod a disparu : bash /home/user/tiktok-videos/outils/installer.sh
