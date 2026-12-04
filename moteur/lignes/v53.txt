@@ -1,0 +1,8 @@
+P|Mon écran est cassé ! || Pas grave, le réparateur du coin va le changer, comme avant !
+L|Comme avant ? || Ha ha ha ! || Avant, mon petit cochon, n'importe quel réparateur changeait l'écran… || et tout remarchait.
+P|Et aujourd'hui ?
+L|Aujourd'hui, beaucoup de pièces sont liées au numéro de série du téléphone. || On appelle ça l'appairage.
+P|L'appairage ?!
+L|En 2021, sur l'iPhone 13, un écran changé hors d'Apple pouvait bloquer Face ID. || Apple a corrigé, après la colère des réparateurs.
+P|Donc la marque décide qui répare mon téléphone ?!
+L|Exactement. || Mais l'Oregon, aux États-Unis, interdit l'appairage depuis 2025.
