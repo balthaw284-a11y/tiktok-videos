@@ -10,6 +10,7 @@ titre pixel blanc 2 lignes + « (C'EST ÇA LE PROBLÈME) » jaune, question fina
    Coût mesuré : ~0,014 $ par vidéo (crédit Speko gratuit ~7,46 $ le 01/12).
    Copier les wav dans /home/user/prod/audio/n/vNN/l0.wav, l1.wav ... + écrire lignes.txt (« P|texte » / « L|texte », « || » = nouveau plan).
 2) ASSEMBLAGE : python3 /home/user/prod/outils/assemble_mai.py NN /home/user/prod/audio/n/vNN /home/user/prod/audio/n/vNN/lignes.txt 1.12
+   Puis : python3 /home/user/prod/outils/fix_rire.py NN (recale « Comme avant ? / Ha ha ha / Avant », whisper rate le rire).
    (1.12 = accélération légère ; viser 30-35 s, réduire le texte plutôt qu'accélérer plus). Puis norm.py -> r2/vNN/mix.wav,
    config.json avec "segs" (= segsNN.json arrondi), "duration".
 3) ANIMATION : copier /home/user/prod/r2/v47/scene.js (lignes 1-129) + /home/user/prod/props.js ; garder tout le moteur (pixel, police, persos, décors, boîte de dialogue, actor, blocks, flash, plate, big, sparks...)
@@ -23,3 +24,5 @@ titre pixel blanc 2 lignes + « (C'EST ÇA LE PROBLÈME) » jaune, question fina
    - Boîte de dialogue : pages ≤ 44 caractères (remplacer « > 50 » par « > 44 »).
    - Mot répété dans une réplique (« Comme avant ? … Avant ») : vérifier segsNN.json, aucun plan de durée nulle ou négative.
 6) RESTAURATION si /home/user/prod a disparu : bash /home/user/tiktok-videos/outils/installer.sh
+   - Pas de « = » dans le texte pixel. Ne pas redéclarer un nom déjà dans props.js (ex. cart) : erreur et vidéo vide.
+   - Whisper « small » peut se tromper : en cas de doute, revérifier la réplique avec le modèle « medium ».

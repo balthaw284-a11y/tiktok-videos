@@ -1,0 +1,8 @@
+P|Mon téléphone est plein ! || Pas grave, je vais ajouter une carte mémoire, comme avant !
+L|Comme avant ? || Ha ha ha ! || Avant, mon petit cochon, beaucoup de téléphones avaient un port pour carte mémoire… || cent vingt-huit gigas, environ quinze euros.
+P|Et aujourd'hui ?
+L|En 2021, avec le Galaxy S21, Samsung a retiré le port sur ses haut de gamme. || Et Apple n'en a jamais mis.
+P|Mais où je mets mes photos ?!
+L|Dans le cloud ! iCloud ne donne que cinq gigas gratuits… || puis c'est deux euros quatre-vingt-dix-neuf par mois pour deux cents gigas.
+P|Donc je paie tous les mois… pour ranger mes photos ?!
+L|Exactement. || En trois ans, ça fait plus de cent euros.
