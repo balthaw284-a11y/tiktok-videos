@@ -1,0 +1,8 @@
+P|Mon boîtier connecté s'est éteint ! || Pas grave, je l'ai payé, il est à moi, comme avant !
+L|Comme avant ? || Ha ha ha ! || Avant, mon petit cochon, un appareil marchait… || tant qu'il n'était pas cassé.
+P|Et aujourd'hui ?
+L|Aujourd'hui, beaucoup d'objets dépendent des serveurs de la marque. || En 2016, Nest, filiale de Google, a coupé les boîtiers Revolv, vendus trois cents dollars.
+P|Coupés ?! Mais ils étaient payés !
+L|Et fin 2024, Spotify a désactivé son boîtier pour voiture. || Ils ont remboursé… mais l'objet, lui, est mort.
+P|Donc j'achète… un objet qui peut s'éteindre ?!
+L|Exactement. || Quand le serveur s'arrête… ton objet aussi.

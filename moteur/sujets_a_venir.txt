@@ -8,4 +8,5 @@
 [FAIT 04/12] 7. Écrans et pièces de rechange : avant, n'importe quel réparateur ; aujourd'hui pièces liées au numéro de série (appairage).
 [FAIT 05/12] 8. Stockage local vs cloud : avant, port carte SD pour 128 Go pas cher ; aujourd'hui supprimé, cloud payant chaque mois.
 [FAIT 05/12] 9. Cartouches d'imprimante : avant, recharge ou génériques ; aujourd'hui puces qui bloquent l'encre non officielle.
-10. Cartes graphiques : avant, le haut de gamme au prix d'une console ; aujourd'hui priorité aux serveurs d'IA, prix qui explosent pour les joueurs.
+[FAIT 06/12] 10. Cartes graphiques : avant, le haut de gamme au prix d'une console ; aujourd'hui priorité aux serveurs d'IA, prix qui explosent pour les joueurs.
+[FAIT 06/12] 11. (ajouté) Objets qui meurent quand le serveur ferme : avant un appareil marchait tant qu'il n'était pas cassé ; aujourd'hui il dépend des serveurs (Revolv 2016, boîtier voiture Spotify 2024).
