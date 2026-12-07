@@ -10,3 +10,5 @@
 [FAIT 05/12] 9. Cartouches d'imprimante : avant, recharge ou génériques ; aujourd'hui puces qui bloquent l'encre non officielle.
 [FAIT 06/12] 10. Cartes graphiques : avant, le haut de gamme au prix d'une console ; aujourd'hui priorité aux serveurs d'IA, prix qui explosent pour les joueurs.
 [FAIT 06/12] 11. (ajouté) Objets qui meurent quand le serveur ferme : avant un appareil marchait tant qu'il n'était pas cassé ; aujourd'hui il dépend des serveurs (Revolv 2016, boîtier voiture Spotify 2024).
+[FAIT 07/12] 12. (ajouté) Streaming : avant un seul abonnement partagé en famille ; aujourd'hui partage payant Netflix (2023), catalogue éparpillé, pub Prime Video (2024) +1,99 €/mois pour l'enlever.
+[FAIT 07/12] 13. (ajouté) Fin de Windows 10 : avant XP mis à jour plus de 12 ans ; aujourd'hui fin du support le 14/10/2025, Windows 11 refuse beaucoup de PC d'avant 2018, 30 $ aux États-Unis, gratuit 1 an en Europe.

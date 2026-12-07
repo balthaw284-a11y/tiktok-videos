@@ -67,3 +67,5 @@ Stockage : avant port carte mémoire (128 Go ~15 €), Galaxy S21 retire le port
 Cartouches : avant génériques ou rechargées, aujourd'hui puce, mise à jour HP 2016, amende Italie 10 M€ (2020), abonnement d'encre HP (pixel) (05/12)
 Cartes graphiques : 2017 meilleure carte Nvidia 700 $, 2025 RTX 5090 à 2000 $ (presque x3), revenus Nvidia surtout centres de données IA (pixel) (06/12)
 Objets morts : avant un appareil marchait tant qu'il n'était pas cassé, Revolv coupé par Nest/Google 2016 (300 $), boîtier voiture Spotify désactivé fin 2024 (pixel) (06/12)
+Streaming : avant un abonnement partagé, partage payant Netflix 2023, films éparpillés Disney/Prime/Max/Apple, pub Prime Video 2024 +1,99 €/mois (pixel) (07/12)
+Windows 10 : XP mis à jour +12 ans, fin du support W10 14 octobre 2025, W11 refuse PC d'avant 2018, 30 $ aux USA, gratuit 1 an en Europe, étude 240 millions de PC (pixel) (07/12)
