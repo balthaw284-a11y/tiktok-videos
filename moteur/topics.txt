@@ -83,3 +83,5 @@ Jeu en ligne payant : gratuit sur PS3, PS Plus obligatoire sur PS4 en 2013 (envi
 Photos plus gratuites : Google Photos illimité gratuit depuis 2015, fin le 1er juin 2021, 15 Go partagés Gmail et Drive, 100 Go à 1,99 €/mois (pixel) (13/12)
 Gratuit pas vraiment : Fortnite gratuit, tenues payantes, plus de 9 milliards $ en 2018-2019, Epic rembourse 245 M$ (FTC 2022) (pixel) (14/12)
 Ta voiture te dénonce : General Motors transmet freinages et vitesse aux assureurs, FTC interdit 5 ans (janvier 2026), clients inscrits sans le savoir (pixel) (14/12)
+La taxe des applis : Apple prend jusqu'à 30 % sur les achats in-app, interdisait aux applis de musique de dire moins cher ailleurs, amende UE 1,8 milliard € (mars 2024, plainte Spotify) (pixel) (16/12)
+Les cookies, tout accepter ? : refuser plus dur qu'accepter, CNIL janvier 2022 : 150 M€ Google, 60 M€ Facebook (pixel) (16/12)
