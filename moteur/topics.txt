@@ -87,3 +87,5 @@ La taxe des applis : Apple prend jusqu'à 30 % sur les achats in-app, interdisai
 Les cookies, tout accepter ? : refuser plus dur qu'accepter, CNIL janvier 2022 : 150 M€ Google, 60 M€ Facebook (pixel) (16/12)
 Résilier, le labyrinthe : FTC contre Amazon Prime, parcours de résiliation « Iliad », accord 2,5 milliards $ (septembre 2025) sans reconnaissance de faute (pixel) (17/12)
 Ton moteur déjà choisi : Google par défaut dans Safari, 20 milliards $ payés à Apple en 2022, monopole illégal (juge Mehta, août 2024) (pixel) (17/12)
+Pas le même prix selon l'âge : Tinder, plus de 30 ans payaient environ deux fois plus, accord 60,5 M$ (2025), arrêt en 2022 (pixel) (18/12)
+Les frais surprise : frais de service ajoutés à la fin, règle FTC du 12 mai 2025, prix total dès le début (billets, locations) (pixel) (18/12)
