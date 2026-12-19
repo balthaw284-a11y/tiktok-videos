@@ -1,0 +1,8 @@
+P|Je commande un livre en ligne ! || Livraison gratuite, comme avant !
+L|Comme avant ? || Ha ha ha ! || Avant, mon petit cochon, tu allais en librairie… || et le prix du livre était le même partout.
+P|Et aujourd'hui ?
+L|Aujourd'hui, Amazon livrait les livres pour un centime. || Alors la France a imposé un minimum : 3 euros sous 35 euros d'achat.
+P|La loi m'oblige à payer la livraison ?!
+L|Et depuis octobre 2023, c'est en vigueur. || Amazon a contesté, et en mai 2026, le Conseil d'État a confirmé la règle.
+P|Donc un centime… c'était trop beau ?!
+L|Exactement. || Pour la loi, ce centime menaçait les petites librairies.
