@@ -91,3 +91,5 @@ Pas le même prix selon l'âge : Tinder, plus de 30 ans payaient environ deux fo
 Les frais surprise : frais de service ajoutés à la fin, règle FTC du 12 mai 2025, prix total dès le début (billets, locations) (pixel) (18/12)
 Livraison à un centime : loi Darcos, 3 € minimum sous 35 €, en vigueur octobre 2023, confirmée par le Conseil d'État (mai 2026) (pixel) (19/12)
 Bourse zéro commission : Robinhood payé pour envoyer les ordres, amende SEC de 65 M$ (décembre 2020) (pixel) (19/12)
+Alexa se souvient : enregistrements gardés par défaut, effacement pas toujours respecté selon la FTC, Amazon paie 25 M$ (mai 2023) (pixel) (20/12)
+La coche bleue payante : coche achetée sur X sans vraie vérification, amende européenne de 120 M€ (DSA, décembre 2025) (pixel) (20/12)
