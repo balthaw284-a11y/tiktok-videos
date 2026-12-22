@@ -95,3 +95,5 @@ Alexa se souvient : enregistrements gardés par défaut, effacement pas toujours
 La coche bleue payante : coche achetée sur X sans vraie vérification, amende européenne de 120 M€ (DSA, décembre 2025) (pixel) (20/12)
 L'antivirus vendait tout : Avast, historique vendu par Jumpshot à plus de 100 entreprises, 16,5 M$ (FTC, 2024) (pixel) (21/12)
 Le coffre au hasard : boîtes à butin payantes, jeux d'argent selon la Belgique (avril 2018) (pixel) (21/12)
+Ta caméra pas si privée : Ring, employés qui regardaient des vidéos de clientes selon la FTC, 5,8 M$ (mai 2023) (pixel) (22/12)
+Plus qu'une chambre : fausse urgence des sites de réservation, engagements de 6 sites devant la CMA (2019) (pixel) (22/12)
