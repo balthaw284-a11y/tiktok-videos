@@ -101,3 +101,5 @@ Ton numéro de sécurité : Twitter utilisait les numéros donnés pour la sécu
 Bout en bout, vraiment ? : Zoom et le faux chiffrement de bout en bout selon la FTC (2020), 85 M$ en 2021 (pixel) (23/12)
 Mode privé pas si privé : procès Google navigation privée, effacement de milliards de données sans paiement (avril 2024) (pixel) (24/12)
 Ta voiture te dénonce : GM/OnStar vendait les données de conduite aux assureurs selon la FTC, interdiction 5 ans (janv. 2026) (pixel) (24/12)
+Dis Siri, dis tout : sous-traitants qui écoutaient Siri (Guardian 2019), accord à 95 M$ sans reconnaissance de faute (pixel) (25/12)
+Le prix pas le vrai : frais cachés de Ticketmaster selon la FTC, jusqu'à 44 % du billet, plainte sept. 2025 (pixel) (25/12)
