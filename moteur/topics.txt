@@ -105,3 +105,5 @@ Dis Siri, dis tout : sous-traitants qui écoutaient Siri (Guardian 2019), accord
 Le prix pas le vrai : frais cachés de Ticketmaster selon la FTC, jusqu'à 44 % du billet, plainte sept. 2025 (pixel) (25/12)
 Moins 70, vraiment ? : fausses réductions de Shein selon la DGCCRF, 57 % sans vraie baisse, amende de 40 M€ (juillet 2025) (pixel) (26/12)
 Un trajet + un abonnement : FTC contre Uber One, facturé sans accord et 23 écrans pour résilier (avril 2025) (pixel) (26/12)
+Tes photos aspirées : Clearview AI, 20 milliards d'images, amende CNIL de 20 M€ (octobre 2022) (pixel) (27/12)
+Ton ADN aux enchères : 23andMe, fuite de 6,9 millions de clients (2023) puis vente aux enchères pour 305 M$ (2025) (pixel) (27/12)
